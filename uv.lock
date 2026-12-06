@@ -3,11 +3,11 @@ revision = 5
 requires-python = ">=3.12"
 resolution-markers = [
     "python_full_version >= '3.13' and extra != 'group-15-edx-submissions-django42-drf315' and extra != 'group-15-edx-submissions-django42-drflatest' and extra != 'group-15-edx-submissions-django52-drf315' and extra == 'group-15-edx-submissions-test'",
+    "python_full_version >= '3.13' and extra != 'group-15-edx-submissions-django42-drf315' and extra != 'group-15-edx-submissions-django42-drflatest' and extra != 'group-15-edx-submissions-django52-drf315' and extra != 'group-15-edx-submissions-test'",
     "python_full_version < '3.13' and extra != 'group-15-edx-submissions-django42-drf315' and extra != 'group-15-edx-submissions-django42-drflatest' and extra != 'group-15-edx-submissions-django52-drf315' and extra == 'group-15-edx-submissions-test'",
     "extra != 'group-15-edx-submissions-dev' and extra != 'group-15-edx-submissions-django42-drf315' and extra != 'group-15-edx-submissions-django42-drflatest' and extra == 'group-15-edx-submissions-django52-drf315' and extra != 'group-15-edx-submissions-doc' and extra != 'group-15-edx-submissions-quality' and extra != 'group-15-edx-submissions-test'",
     "extra != 'group-15-edx-submissions-dev' and extra != 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-django42-drflatest' and extra != 'group-15-edx-submissions-django52-drf315' and extra != 'group-15-edx-submissions-doc' and extra != 'group-15-edx-submissions-quality' and extra != 'group-15-edx-submissions-test'",
     "extra != 'group-15-edx-submissions-dev' and extra == 'group-15-edx-submissions-django42-drf315' and extra != 'group-15-edx-submissions-django42-drflatest' and extra != 'group-15-edx-submissions-django52-drf315' and extra != 'group-15-edx-submissions-doc' and extra != 'group-15-edx-submissions-quality' and extra != 'group-15-edx-submissions-test'",
-    "python_full_version >= '3.13' and extra != 'group-15-edx-submissions-django42-drf315' and extra != 'group-15-edx-submissions-django42-drflatest' and extra != 'group-15-edx-submissions-django52-drf315' and extra != 'group-15-edx-submissions-test'",
     "python_full_version < '3.13' and extra != 'group-15-edx-submissions-django42-drf315' and extra != 'group-15-edx-submissions-django42-drflatest' and extra != 'group-15-edx-submissions-django52-drf315' and extra != 'group-15-edx-submissions-test'",
 ]
 conflicts = [[
@@ -152,7 +152,7 @@ name = "cffi"
 version = "2.1.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "pycparser", marker = "implementation_name != 'PyPy' or (extra == 'group-15-edx-submissions-dev' and extra == 'group-15-edx-submissions-django42-drf315') or (extra == 'group-15-edx-submissions-dev' and extra == 'group-15-edx-submissions-django42-drflatest') or (extra == 'group-15-edx-submissions-dev' and extra == 'group-15-edx-submissions-django52-drf315') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-django42-drflatest') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-django52-drf315') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-doc') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-quality') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-test') or (extra == 'group-15-edx-submissions-django42-drflatest' and extra == 'group-15-edx-submissions-django52-drf315') or (extra == 'group-15-edx-submissions-django42-drflatest' and extra == 'group-15-edx-submissions-doc') or (extra == 'group-15-edx-submissions-django42-drflatest' and extra == 'group-15-edx-submissions-quality') or (extra == 'group-15-edx-submissions-django42-drflatest' and extra == 'group-15-edx-submissions-test') or (extra == 'group-15-edx-submissions-django52-drf315' and extra == 'group-15-edx-submissions-doc') or (extra == 'group-15-edx-submissions-django52-drf315' and extra == 'group-15-edx-submissions-quality') or (extra == 'group-15-edx-submissions-django52-drf315' and extra == 'group-15-edx-submissions-test')" },
+    { name = "pycparser", marker = "implementation_name != 'PyPy'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/9e/ef/008a1939e372c06329a3fce4279c02f328488f3526744906eeec3da7ad5f/cffi-2.1.1.tar.gz", hash = "sha256:dd31f52ea1086513bb9df30f8fcee9b8918323ae067a3d5b78bc826a000712be", size = 530807, upload-time = "2026-08-03T21:21:18.939Z" }
 wheels = [
@@ -581,9 +581,9 @@ version = "5.2.19"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.13' and extra != 'group-15-edx-submissions-django42-drf315' and extra != 'group-15-edx-submissions-django42-drflatest' and extra != 'group-15-edx-submissions-django52-drf315' and extra == 'group-15-edx-submissions-test'",
+    "python_full_version >= '3.13' and extra != 'group-15-edx-submissions-django42-drf315' and extra != 'group-15-edx-submissions-django42-drflatest' and extra != 'group-15-edx-submissions-django52-drf315' and extra != 'group-15-edx-submissions-test'",
     "python_full_version < '3.13' and extra != 'group-15-edx-submissions-django42-drf315' and extra != 'group-15-edx-submissions-django42-drflatest' and extra != 'group-15-edx-submissions-django52-drf315' and extra == 'group-15-edx-submissions-test'",
     "extra != 'group-15-edx-submissions-dev' and extra != 'group-15-edx-submissions-django42-drf315' and extra != 'group-15-edx-submissions-django42-drflatest' and extra == 'group-15-edx-submissions-django52-drf315' and extra != 'group-15-edx-submissions-doc' and extra != 'group-15-edx-submissions-quality' and extra != 'group-15-edx-submissions-test'",
-    "python_full_version >= '3.13' and extra != 'group-15-edx-submissions-django42-drf315' and extra != 'group-15-edx-submissions-django42-drflatest' and extra != 'group-15-edx-submissions-django52-drf315' and extra != 'group-15-edx-submissions-test'",
     "python_full_version < '3.13' and extra != 'group-15-edx-submissions-django42-drf315' and extra != 'group-15-edx-submissions-django42-drflatest' and extra != 'group-15-edx-submissions-django52-drf315' and extra != 'group-15-edx-submissions-test'",
 ]
 dependencies = [
@@ -1080,7 +1080,7 @@ name = "faker"
 version = "40.54.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "tzdata", marker = "sys_platform == 'win32' or (extra == 'group-15-edx-submissions-dev' and extra == 'group-15-edx-submissions-django42-drf315') or (extra == 'group-15-edx-submissions-dev' and extra == 'group-15-edx-submissions-django42-drflatest') or (extra == 'group-15-edx-submissions-dev' and extra == 'group-15-edx-submissions-django52-drf315') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-django42-drflatest') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-django52-drf315') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-doc') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-quality') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-test') or (extra == 'group-15-edx-submissions-django42-drflatest' and extra == 'group-15-edx-submissions-django52-drf315') or (extra == 'group-15-edx-submissions-django42-drflatest' and extra == 'group-15-edx-submissions-doc') or (extra == 'group-15-edx-submissions-django42-drflatest' and extra == 'group-15-edx-submissions-quality') or (extra == 'group-15-edx-submissions-django42-drflatest' and extra == 'group-15-edx-submissions-test') or (extra == 'group-15-edx-submissions-django52-drf315' and extra == 'group-15-edx-submissions-doc') or (extra == 'group-15-edx-submissions-django52-drf315' and extra == 'group-15-edx-submissions-quality') or (extra == 'group-15-edx-submissions-django52-drf315' and extra == 'group-15-edx-submissions-test')" },
+    { name = "tzdata", marker = "sys_platform == 'win32'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/d9/64/eace8e5941eaf51b62d56a54e3ab8380934b0ab2deef2c640ed1153ea47f/faker-40.54.0.tar.gz", hash = "sha256:38fba73e32699a9f1071724d67e5a66a84bf057987cffb27c9d0c979fda3f135", size = 2037669, upload-time = "2026-11-10T22:05:54.089Z" }
 wheels = [
@@ -1129,11 +1129,11 @@ wheels = [
 
 [[package]]
 name = "filelock"
-version = "4.2.10"
+version = "4.3.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/a1/cf/05bcdacabdc0aec7dc8e19d76281bd82325df62dae3b6430e9ba57397689/filelock-4.2.10.tar.gz", hash = "sha256:fcc3c0cb8bfe7f4b3bb0e231c04b15dbad068cb3c2515f343d8fde4dce93bd5d", size = 670595, upload-time = "2026-11-09T18:58:00.54Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/6c/bf/a895b0b8e83d0a64d134f658e393e83998abfc22bbb8b58181ce55268706/filelock-4.3.0.tar.gz", hash = "sha256:143407310acf479e82d88068e3b9a6486f45fb410c0ed8729fe7359eaabeb6f1", size = 742199, upload-time = "2026-11-22T02:15:03.187Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ef/90/5d0096a325aa0f83ba7a3968bfb485b67e32c947bdf9cd0fcb4b485be718/filelock-4.2.10-py3-none-any.whl", hash = "sha256:9479aaeb4db20b5a53e3da28493edd24720b66b8a0b84030aa56ccdf243d6857", size = 218040, upload-time = "2026-11-09T18:57:59.088Z" },
+    { url = "https://files.pythonhosted.org/packages/68/66/870b527908a06c7ec0e91239bd2c4d0bb22921efd4f915428b4e47d461a6/filelock-4.3.0-py3-none-any.whl", hash = "sha256:f933f39f7e01249a4a49b9abab30edc6d4b874624c3de5dd0b0d137aa8adb979", size = 244553, upload-time = "2026-11-22T02:15:01.667Z" },
 ]
 
 [[package]]
@@ -1684,7 +1684,7 @@ version = "4.1.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "astroid" },
-    { name = "colorama", marker = "sys_platform == 'win32' or (extra == 'group-15-edx-submissions-dev' and extra == 'group-15-edx-submissions-django42-drf315') or (extra == 'group-15-edx-submissions-dev' and extra == 'group-15-edx-submissions-django42-drflatest') or (extra == 'group-15-edx-submissions-dev' and extra == 'group-15-edx-submissions-django52-drf315') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-django42-drflatest') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-django52-drf315') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-doc') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-quality') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-test') or (extra == 'group-15-edx-submissions-django42-drflatest' and extra == 'group-15-edx-submissions-django52-drf315') or (extra == 'group-15-edx-submissions-django42-drflatest' and extra == 'group-15-edx-submissions-doc') or (extra == 'group-15-edx-submissions-django42-drflatest' and extra == 'group-15-edx-submissions-quality') or (extra == 'group-15-edx-submissions-django42-drflatest' and extra == 'group-15-edx-submissions-test') or (extra == 'group-15-edx-submissions-django52-drf315' and extra == 'group-15-edx-submissions-doc') or (extra == 'group-15-edx-submissions-django52-drf315' and extra == 'group-15-edx-submissions-quality') or (extra == 'group-15-edx-submissions-django52-drf315' and extra == 'group-15-edx-submissions-test')" },
+    { name = "colorama", marker = "sys_platform == 'win32'" },
     { name = "dill" },
     { name = "isort" },
     { name = "mccabe" },
@@ -1808,7 +1808,7 @@ name = "pynacl"
 version = "1.6.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "cffi", marker = "platform_python_implementation != 'PyPy' or (extra == 'group-15-edx-submissions-dev' and extra == 'group-15-edx-submissions-django42-drf315') or (extra == 'group-15-edx-submissions-dev' and extra == 'group-15-edx-submissions-django42-drflatest') or (extra == 'group-15-edx-submissions-dev' and extra == 'group-15-edx-submissions-django52-drf315') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-django42-drflatest') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-django52-drf315') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-doc') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-quality') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-test') or (extra == 'group-15-edx-submissions-django42-drflatest' and extra == 'group-15-edx-submissions-django52-drf315') or (extra == 'group-15-edx-submissions-django42-drflatest' and extra == 'group-15-edx-submissions-doc') or (extra == 'group-15-edx-submissions-django42-drflatest' and extra == 'group-15-edx-submissions-quality') or (extra == 'group-15-edx-submissions-django42-drflatest' and extra == 'group-15-edx-submissions-test') or (extra == 'group-15-edx-submissions-django52-drf315' and extra == 'group-15-edx-submissions-doc') or (extra == 'group-15-edx-submissions-django52-drf315' and extra == 'group-15-edx-submissions-quality') or (extra == 'group-15-edx-submissions-django52-drf315' and extra == 'group-15-edx-submissions-test')" },
+    { name = "cffi", marker = "platform_python_implementation != 'PyPy'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/d9/9a/4019b524b03a13438637b11538c82781a5eda427394380381af8f04f467a/pynacl-1.6.2.tar.gz", hash = "sha256:018494d6d696ae03c7e656e5e74cdfd8ea1326962cc401bcf018f1ed8436811c", size = 3511692, upload-time = "2026-01-01T17:48:10.851Z" }
 wheels = [
@@ -1855,7 +1855,7 @@ name = "pytest"
 version = "9.2.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "colorama", marker = "sys_platform == 'win32' or (extra == 'group-15-edx-submissions-dev' and extra == 'group-15-edx-submissions-django42-drf315') or (extra == 'group-15-edx-submissions-dev' and extra == 'group-15-edx-submissions-django42-drflatest') or (extra == 'group-15-edx-submissions-dev' and extra == 'group-15-edx-submissions-django52-drf315') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-django42-drflatest') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-django52-drf315') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-doc') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-quality') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-test') or (extra == 'group-15-edx-submissions-django42-drflatest' and extra == 'group-15-edx-submissions-django52-drf315') or (extra == 'group-15-edx-submissions-django42-drflatest' and extra == 'group-15-edx-submissions-doc') or (extra == 'group-15-edx-submissions-django42-drflatest' and extra == 'group-15-edx-submissions-quality') or (extra == 'group-15-edx-submissions-django42-drflatest' and extra == 'group-15-edx-submissions-test') or (extra == 'group-15-edx-submissions-django52-drf315' and extra == 'group-15-edx-submissions-doc') or (extra == 'group-15-edx-submissions-django52-drf315' and extra == 'group-15-edx-submissions-quality') or (extra == 'group-15-edx-submissions-django52-drf315' and extra == 'group-15-edx-submissions-test')" },
+    { name = "colorama", marker = "sys_platform == 'win32'" },
     { name = "iniconfig" },
     { name = "packaging" },
     { name = "pluggy" },
@@ -2267,7 +2267,7 @@ dependencies = [
     { name = "pyproject-api" },
     { name = "python-discovery" },
     { name = "tomli-w" },
-    { name = "typing-extensions", marker = "python_full_version < '3.13' or (extra == 'group-15-edx-submissions-dev' and extra == 'group-15-edx-submissions-django42-drf315') or (extra == 'group-15-edx-submissions-dev' and extra == 'group-15-edx-submissions-django42-drflatest') or (extra == 'group-15-edx-submissions-dev' and extra == 'group-15-edx-submissions-django52-drf315') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-django42-drflatest') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-django52-drf315') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-doc') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-quality') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-test') or (extra == 'group-15-edx-submissions-django42-drflatest' and extra == 'group-15-edx-submissions-django52-drf315') or (extra == 'group-15-edx-submissions-django42-drflatest' and extra == 'group-15-edx-submissions-doc') or (extra == 'group-15-edx-submissions-django42-drflatest' and extra == 'group-15-edx-submissions-quality') or (extra == 'group-15-edx-submissions-django42-drflatest' and extra == 'group-15-edx-submissions-test') or (extra == 'group-15-edx-submissions-django52-drf315' and extra == 'group-15-edx-submissions-doc') or (extra == 'group-15-edx-submissions-django52-drf315' and extra == 'group-15-edx-submissions-quality') or (extra == 'group-15-edx-submissions-django52-drf315' and extra == 'group-15-edx-submissions-test')" },
+    { name = "typing-extensions", marker = "python_full_version < '3.13'" },
     { name = "virtualenv" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/da/4e/703160b580afbecef60e764708adbbf37f102aadfcbce9bb122e924e994d/tox-4.67.13.tar.gz", hash = "sha256:9f70b44ca2e31d91d8fe2e2917f505554950adc3961c0ee70bb42db16d903f62", size = 425618, upload-time = "2026-11-06T15:33:01.95Z" }
@@ -2306,7 +2306,7 @@ version = "0.29.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "annotated-doc" },
-    { name = "colorama", marker = "sys_platform == 'win32' or (extra == 'group-15-edx-submissions-dev' and extra == 'group-15-edx-submissions-django42-drf315') or (extra == 'group-15-edx-submissions-dev' and extra == 'group-15-edx-submissions-django42-drflatest') or (extra == 'group-15-edx-submissions-dev' and extra == 'group-15-edx-submissions-django52-drf315') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-django42-drflatest') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-django52-drf315') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-doc') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-quality') or (extra == 'group-15-edx-submissions-django42-drf315' and extra == 'group-15-edx-submissions-test') or (extra == 'group-15-edx-submissions-django42-drflatest' and extra == 'group-15-edx-submissions-django52-drf315') or (extra == 'group-15-edx-submissions-django42-drflatest' and extra == 'group-15-edx-submissions-doc') or (extra == 'group-15-edx-submissions-django42-drflatest' and extra == 'group-15-edx-submissions-quality') or (extra == 'group-15-edx-submissions-django42-drflatest' and extra == 'group-15-edx-submissions-test') or (extra == 'group-15-edx-submissions-django52-drf315' and extra == 'group-15-edx-submissions-doc') or (extra == 'group-15-edx-submissions-django52-drf315' and extra == 'group-15-edx-submissions-quality') or (extra == 'group-15-edx-submissions-django52-drf315' and extra == 'group-15-edx-submissions-test')" },
+    { name = "colorama", marker = "sys_platform == 'win32'" },
     { name = "pydantic" },
     { name = "rich" },
     { name = "shellingham" },

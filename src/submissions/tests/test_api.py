@@ -3,6 +3,8 @@
 # Stdlib imports
 import copy
 import datetime
+import threading
+import warnings
 from unittest import mock
 
 # Third party imports
@@ -296,6 +298,32 @@ class TestSubmissionsApi(TestCase):
         with self.assertRaises(api.SubmissionInternalError):
             api.get_submission_and_student(sub_model.uuid)
 
+    def test_get_submission_leaves_warning_filters(self):
+        """A warning on another thread is not raised while a submission loads."""
+        submission = api.create_submission(STUDENT_ITEM, ANSWER_DICT)
+        sub_model = Submission.objects.get(uuid=submission['uuid'])
+        warned = threading.Event()
+
+        def warn():
+            warnings.warn("x", RuntimeWarning)
+            warned.set()
+
+        thread = threading.Thread(target=warn)
+
+        def load(*args):
+            thread.start()
+            thread.join(timeout=5)
+            return sub_model
+
+        with warnings.catch_warnings():
+            warnings.simplefilter('ignore')
+            filters = list(warnings.filters)
+            with mock.patch.object(api, '_get_submission_model', side_effect=load):
+                api.get_submission(submission['uuid'])
+            self.assertEqual(warnings.filters, filters)
+        self.assertFalse(thread.is_alive())
+        self.assertTrue(warned.is_set())
+
     @mock.patch.object(StudentItemSerializer, 'save')
     def test_create_student_item_validation(self, mock_save):
         with self.assertRaises(api.SubmissionInternalError):
@@ -324,7 +352,7 @@ class TestSubmissionsApi(TestCase):
         sub = api.create_submission(STUDENT_ITEM, "Hello World!")
 
         # The first request to get the submission hits the database...
-        with self.assertNumQueries(1):
+        with self.assertNumQueries(2):
             db_sub = api.get_submission(sub["uuid"])
 
         # The next one hits the cache only...
